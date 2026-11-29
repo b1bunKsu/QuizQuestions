@@ -282,8 +282,8 @@
   {
     "id": 41,
     "type": "OX",
-    "question": "元素記号「Au」は\\金を表す",
-    "answer": "X",
+    "question": "元素記号「Au」は\\w金を表す",
+    "answer": "O",
     "difficulty": "NORMAL"
   },
   {
