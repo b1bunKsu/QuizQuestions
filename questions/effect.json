@@ -301,7 +301,8 @@
     "question": "その咲き方と見た目からこの名前が付けられました",
     "hint": "芝桜",
     "answer": "しばざくら",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   },
   {
     "id": 39,
@@ -309,7 +310,8 @@
     "question": "海の中をゆらゆらと漂う癒し生物",
     "hint": "海月",
     "answer": "クラゲ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   },
   {
     "id": 40,
@@ -317,7 +319,8 @@
     "question": "その形からこの漢字が当てられた生き物",
     "hint": "海星",
     "answer": "ヒトデ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   },
   {
     "id": 41,
@@ -325,7 +328,8 @@
     "question": "水族館のショーで大ジャンプ！",
     "hint": "海豚",
     "answer": "イルカ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   },
   {
     "id": 42,
@@ -333,7 +337,8 @@
     "question": "ズルズルと啜って食べます",
     "hint": "拉麺",
     "answer": "ラーメン",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   },
   {
     "id": 43,
@@ -349,7 +354,8 @@
     "question": "独特の香りがある乳製品",
     "hint": "乾酪",
     "answer": "チーズ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   },
   {
     "id": 45,
