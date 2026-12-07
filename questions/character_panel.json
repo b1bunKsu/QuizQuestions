@@ -795,7 +795,8 @@
       "四",
       "月"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "Tsume"
   },
   {
     "id": 43,
@@ -814,7 +815,8 @@
       "馬",
       "北"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "Tsume"
   },
   {
     "id": 44,
@@ -833,7 +835,8 @@
       "水",
       "海"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "Tsume"
   },
   {
     "id": 45,
@@ -852,7 +855,8 @@
       "グ",
       "ミ"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "Tsume"
   },
   {
     "id": 46,
@@ -871,7 +875,8 @@
       "均",
       "線"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "Tsume"
   },
   {
     "id": 47,
@@ -2144,7 +2149,8 @@
       "赤",
       "間"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   },
   {
     "id": 114,
