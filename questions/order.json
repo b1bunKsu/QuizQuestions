@@ -10,7 +10,8 @@
       "火星",
       "木星"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
@@ -22,7 +23,8 @@
       "リボ",
       "核酸"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
@@ -34,7 +36,8 @@
       "さなぎ",
       "成虫"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
@@ -47,7 +50,8 @@
       "ルーを入れる",
       "ご飯にかける"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
@@ -60,7 +64,8 @@
       "馬",
       "象"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
@@ -73,7 +78,8 @@
       "ト",
       "フ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
@@ -86,7 +92,8 @@
       "電球",
       "インターネット"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
@@ -99,7 +106,8 @@
       "25",
       "100"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
@@ -111,7 +119,8 @@
       "二",
       "鳥"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 10,
@@ -123,7 +132,8 @@
       "秋",
       "冬"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 11,
@@ -136,7 +146,8 @@
       "20",
       "50"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 12,
@@ -149,7 +160,8 @@
       "テーブルに並べる",
       "食べる"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 13,
@@ -162,7 +174,8 @@
       "大人",
       "お年寄り"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 14,
@@ -175,7 +188,8 @@
       "火星",
       "土星"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 15,
@@ -188,7 +202,8 @@
       "産業革命が始まる",
       "人類が月に着陸"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 16,
@@ -201,7 +216,8 @@
       "蒸らす",
       "器に盛る"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 17,
@@ -214,7 +230,8 @@
       "バス",
       "飛行機"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 18,
@@ -227,7 +244,8 @@
       "電話",
       "スマートフォン"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 19,
@@ -240,7 +258,8 @@
       "江戸時代",
       "明治時代"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 20,
@@ -253,7 +272,8 @@
       "アルベルト・アインシュタイン",
       "スティーブン・ホーキング"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 21,
@@ -265,7 +285,8 @@
       "応",
       "報"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 22,
@@ -278,7 +299,8 @@
       "新しい結合ができる",
       "生成物ができる"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 23,
@@ -291,7 +313,8 @@
       "ショパン",
       "ドビュッシー"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 24,
@@ -303,7 +326,8 @@
       "大阪城",
       "熊本城"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 25,
@@ -316,7 +340,8 @@
       "ハッブル宇宙望遠鏡打ち上げ",
       "はやぶさ2号帰還"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 26,
@@ -328,7 +353,8 @@
       "ナトリウム",
       "鉄"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 27,
@@ -340,7 +366,8 @@
       "愛知県",
       "福岡県"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 28,
@@ -352,7 +379,8 @@
       "関ヶ原の戦い",
       "明治維新"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 29,
@@ -364,7 +392,8 @@
       "センチメートル",
       "ミリメートル"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 30,
@@ -376,7 +405,8 @@
       "奥穂高岳",
       "槍ヶ岳"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 31,
@@ -388,7 +418,8 @@
       "5の2乗",
       "4の2乗"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 32,
@@ -400,7 +431,8 @@
       "地球",
       "火星"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 33,
@@ -412,7 +444,8 @@
       "リチウム",
       "ベリリウム"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 34,
@@ -424,7 +457,8 @@
       "3の2乗",
       "2の4乗"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 35,
@@ -436,7 +470,8 @@
       "後期",
       "終期"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 36,
@@ -448,7 +483,8 @@
       "可視光線",
       "紫外線"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 37,
@@ -460,7 +496,8 @@
       "酸素",
       "メタン"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 38,
@@ -472,7 +509,8 @@
       "外核",
       "内核"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 39,
@@ -484,7 +522,8 @@
       "1/4",
       "1/3"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 40,
@@ -496,7 +535,8 @@
       "地球",
       "火星"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 41,
@@ -508,7 +548,8 @@
       "ミリ",
       "センチ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 42,
@@ -520,7 +561,8 @@
       "胃",
       "小腸"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 43,
@@ -532,7 +574,8 @@
       "mRNA",
       "翻訳"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 44,
@@ -544,7 +587,8 @@
       "√5",
       "√10"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 45,
@@ -556,7 +600,8 @@
       "銅",
       "鉄"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 46,
@@ -568,7 +613,8 @@
       "土星",
       "天王星"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 47,
@@ -580,7 +626,8 @@
       "3/4",
       "4/5"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 48,
@@ -592,7 +639,8 @@
       "A型",
       "F型"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 49,
@@ -604,7 +652,8 @@
       "窒素",
       "酸素"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 50,
@@ -616,7 +665,8 @@
       "3の3乗",
       "2の5乗"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 51,
@@ -628,7 +678,8 @@
       "金星",
       "地球"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 52,
@@ -641,7 +692,8 @@
       "フッ素",
       "ネオン"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 53,
@@ -657,7 +709,8 @@
       "天王星",
       "海王星"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 54,
@@ -672,7 +725,8 @@
       "属",
       "種"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 55,
@@ -687,7 +741,8 @@
       "データリンク層",
       "物理層"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 56,
@@ -701,7 +756,8 @@
       "n²",
       "2ⁿ"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 57,
@@ -716,7 +772,8 @@
       "X線",
       "ガンマ線"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 58,
@@ -729,7 +786,8 @@
       "長3度",
       "完全4度"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 59,
@@ -741,7 +799,8 @@
       "G2期",
       "M期"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 60,
@@ -752,7 +811,8 @@
       "二重結合",
       "三重結合"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 61,
@@ -763,7 +823,8 @@
       "有効求人倍率",
       "完全失業率"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 62,
@@ -775,7 +836,8 @@
       "ドイツ語",
       "ハンガリー語"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 63,
@@ -788,7 +850,8 @@
       "酸素",
       "アルゴン"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 64,
@@ -800,7 +863,8 @@
       "面積",
       "体積"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 65,
@@ -813,7 +877,8 @@
       "平成",
       "令和"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 66,
@@ -826,7 +891,8 @@
       "3.2",
       "√11"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 67,
@@ -839,7 +905,8 @@
       "ジュラ紀",
       "白亜紀"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 68,
@@ -852,7 +919,8 @@
       "実数",
       "複素数"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 69,
@@ -864,7 +932,8 @@
       "北千住",
       "銀座"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 70,
@@ -875,7 +944,8 @@
       "Theft",
       "Auto"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 71,
@@ -887,7 +957,8 @@
       "ほんとの",
       "ひみつ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 72,
@@ -900,7 +971,8 @@
       "近畿地方",
       "四国地方"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 73,
@@ -913,7 +985,8 @@
       "September",
       "December"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 74,
@@ -926,7 +999,8 @@
       "1/3",
       "1/2"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 75,
@@ -941,7 +1015,8 @@
       "ラ",
       "シ"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 76,
@@ -955,7 +1030,8 @@
       "奈良時代",
       "平安時代"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 77,
@@ -968,7 +1044,8 @@
       "0.25",
       "0.5"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 78,
@@ -981,7 +1058,8 @@
       "たんぽぽ",
       "ひまわり"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 79,
@@ -996,7 +1074,8 @@
       "Saturday",
       "Sunday"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 80,
@@ -1010,7 +1089,8 @@
       "週",
       "年"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 81,
@@ -1024,7 +1104,8 @@
       "100円玉",
       "500円玉"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 82,
@@ -1037,7 +1118,8 @@
       "開花",
       "種子の成熟"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 83,
@@ -1049,7 +1131,8 @@
       "鈍角",
       "平角"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 84,
@@ -1062,7 +1145,8 @@
       "fifteen",
       "twenty"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 85,
@@ -1076,7 +1160,8 @@
       "江戸時代",
       "明治時代"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 86,
@@ -1090,7 +1175,8 @@
       "大阪府",
       "沖縄県"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 87,
@@ -1104,7 +1190,8 @@
       "足利尊氏",
       "徳川家康"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 88,
@@ -1118,7 +1205,8 @@
       "f",
       "ff"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 89,
@@ -1131,7 +1219,8 @@
       "二分音符",
       "全音符"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 90,
@@ -1144,7 +1233,8 @@
       "長野県",
       "新潟県"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 91,
@@ -1157,7 +1247,8 @@
       "承久の乱",
       "応仁の乱"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 92,
@@ -1171,7 +1262,8 @@
       "森",
       "語"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 93,
@@ -1185,7 +1277,8 @@
       "南極大陸",
       "オーストラリア大陸"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 94,
@@ -1196,7 +1289,8 @@
       "大西洋",
       "インド洋"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 95,
@@ -1210,7 +1304,8 @@
       "気管支",
       "肺胞"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 96,
@@ -1224,7 +1319,8 @@
       "1/3",
       "2/3"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 97,
@@ -1237,7 +1333,8 @@
       "関ヶ原の戦い",
       "大坂夏の陣"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 98,
@@ -1251,7 +1348,8 @@
       "塩素",
       "カルシウム"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 99,
@@ -1262,7 +1360,8 @@
       "寛政の改革",
       "天保の改革"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 100,
@@ -1275,7 +1374,8 @@
       "徳川吉宗",
       "徳川慶喜"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 101,
@@ -1289,7 +1389,8 @@
       "大日本帝国憲法発布",
       "第一回帝国議会"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 102,
@@ -1302,7 +1403,8 @@
       "フランス革命",
       "ウィーン会議の開催"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 103,
@@ -1315,7 +1417,8 @@
       "天塩川",
       "北上川"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 104,
@@ -1328,7 +1431,8 @@
       "猪苗代湖",
       "中海"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 105,
@@ -1341,7 +1445,8 @@
       "徒然草",
       "おくのほそ道"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 106,
@@ -1354,7 +1459,8 @@
       "シューベルト",
       "ショパン"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 107,
@@ -1368,7 +1474,8 @@
       "√8",
       "3"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 108,
@@ -1381,7 +1488,8 @@
       "2³",
       "3²"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 109,
@@ -1394,7 +1502,8 @@
       "世界恐慌",
       "第二次世界大戦の開始"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 110,
@@ -1407,7 +1516,8 @@
       "東海道新幹線の開業",
       "沖縄の日本復帰"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 111,
@@ -1420,7 +1530,8 @@
       "10万分の1",
       "20万分の1"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 112,
@@ -1434,6 +1545,20 @@
       "地球",
       "木星",
       "太陽"
+    ],
+    "difficulty": "HARD",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 113,
+    "type": "ORDER-A",
+    "question": "アライアンス・アーツから2026年12月8日に\nSteamで発売された、酒の悪魔「ファム・スール」と\nショットグラスで飲み比べを行うロシアンルーレット\n飲みサバイバルゲームのタイトルは？",
+    "author": "びぶ*´",
+    "choices": [
+      "PUKEY",
+      "GODDESS",
+      "SHOT",
+      "TRICK"
     ],
     "difficulty": "HARD"
   }
